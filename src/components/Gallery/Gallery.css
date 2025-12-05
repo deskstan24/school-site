@@ -1,0 +1,36 @@
+.gallery {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 80px auto;
+  width: 90%;
+}
+
+.photos {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.photos img {
+  width: 23%;
+  border-radius: 10px;
+}
+
+button img {
+  width: 20px;
+  margin-left: 10px;
+}
+
+/* Responsive Setting */
+@media (max-width: 800px) {
+  .photos {
+    flex-wrap: wrap;
+  }
+  .photos img {
+    width: 45%;
+    margin: 10px 0;
+  }
+}

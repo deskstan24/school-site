@@ -1,0 +1,77 @@
+import React from "react";
+import "./Contact.css";
+import msg_icon from "../../assets/msg-icon.png";
+import mail_icon from "../../assets/mail-icon.png";
+import phone_icon from "../../assets/phone-icon.png";
+import location_icon from "../../assets/location-icon.png";
+import white_arrow from "../../assets/white-arrow.png";
+
+const Contact = () => {
+  //   const [result, setResult] = useState("");
+
+  //   const onSubmit = async (event) => {
+  //     event.preventDefault();
+  //     const formData = new FormData(event.target);
+  //     formData.append("access_key", "53ecba93-50fd-4c75-9edf-af8c4624e5bf");
+
+  //     const response = await fetch("https://api.web3forms.com/submit", {
+  //       method: "POST",
+  //       body: formData
+  //     });
+
+  //     const data = await response.json();
+  //     if (data.success) {
+  //       setResult("Success!");
+  //       event.target.reset();
+  //     } else {
+  //       setResult("Error");
+  //     }
+  //   };
+
+  return (
+    <div className="contact">
+      <div className="contact-info">
+        <h3>
+          Send us a message <img src={msg_icon} />
+        </h3>
+        <p>
+          Feel free to reach out through contact form or find our contact information
+          below. Your feedback, questions, and suggestions are important to us as we
+          strive to provide exceptional service to our university community
+        </p>
+        <ul>
+          <li>
+            <img src={mail_icon} /> Contact@GreatStack.dev
+          </li>
+          <li>
+            <img src={phone_icon} /> +234 81-301-4786
+          </li>
+          <li>
+            <img src={location_icon} /> Black Tower, Andor
+          </li>
+        </ul>
+      </div>
+      <div className="contact-info">
+        <form>
+          <label htmlFor="">Your name:</label>
+          <input type="text" name="name" placeholder="Write down your name" required />
+          <label htmlFor="">Phone number:</label>
+          <input type="tel" name="phone" placeholder="Put in your digits" required />
+          <label htmlFor="">Write us here:</label>
+          <textarea
+            name="message"
+            row="6"
+            placeholder="Write your message"
+            required
+          ></textarea>
+          <button type="submit" className="btn dark-btn">
+            Submit now
+          </button>
+        </form>
+        {/* <span> {result} </span> */}
+      </div>
+    </div>
+  );
+};
+
+export default Contact;
