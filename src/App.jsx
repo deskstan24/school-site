@@ -8,6 +8,7 @@ import Gallery from "./components/Gallery/Gallery";
 import Testimonials from "./components/Testimonials/Testimonials";
 import VideoPlayer from "./components/VideoPlayer/VideoPlayer";
 import Contact from "./components/Contact/Contact";
+import Footer from "./components/Footer/Footer";
 
 function App() {
   const [playState, setPlayState] = useState(false);
@@ -26,6 +27,7 @@ function App() {
         <Testimonials />
         <Title subTitle="CONTACT US" title="Get in touch" />
         <Contact />
+        <Footer />
       </div>
       <VideoPlayer playState={playState} setPlayState={setPlayState} />
     </div>
