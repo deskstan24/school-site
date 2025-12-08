@@ -47,7 +47,7 @@ const Navbar = () => {
         </li>
         <li>
           {" "}
-          <Link to="testimonials" smooth={true} offset={-200} duration={500}>
+          <Link to="testimonials" smooth={true} offset={-250} duration={500}>
             {" "}
             Testimonials{" "}
           </Link>
@@ -55,7 +55,7 @@ const Navbar = () => {
         <li>
           <button className="btn">
             {" "}
-            <Link to="programs" smooth={true} offset={0} duration={500}>
+            <Link to="contact" smooth={true} offset={-150} duration={500}>
               Contact us{" "}
             </Link>
           </button>
